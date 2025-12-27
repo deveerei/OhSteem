@@ -1,5 +1,10 @@
 OhSteem (forked from 0hh1)
-====
+===
+
+## Updated
+20250828 Updated for Focal by Alaskalinuxuser.
+
+---
 
 A lovely little logic game by [Q42](http://q42.com) and was written by [Martin Kool](http://twitter.com/mrtnkl).
 
